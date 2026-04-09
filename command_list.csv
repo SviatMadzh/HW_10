@@ -1,0 +1,49 @@
+    1  git config --global user name "SviatMadzh"
+    2  git config --global user.name "SviatMadzh"
+    3  git config --global user.email "madzhar.sviatoslav@gmail.com"
+    4  git clone https://github.com/SviatMadzh/HW_10
+    5  pwd
+    6  cd Стільниця
+    7  mkdir HW_10
+    8  ls
+    9  cd HW_10
+   10  git clone https://github.com/SviatMadzh/HW_10
+   11  ls
+   12  cd HW_10
+   13  ls
+   14  touch text_ignore.txt
+   15  ls
+   16  ls -a
+   17  nano .gitignore
+   18  ls -a
+   19  git status
+   20  git add
+   21  git add.
+   22  git add .
+   23  git status
+   24  git commit -m "Створено файл text_ignore.txt і внесено зміни в .gitignore"
+   25  ls -a
+   26  touch main_text.txt
+   27  ls
+   28  git status
+   29  git add .
+   30  git status
+   31  git commit -m "Створено файл main_text.txt"
+   32  git checkout -b develop
+   33  git switch develop
+   34  git ststus
+   35  git status
+   36  git add .
+   37  git commit -m "Створено гілку develop"
+   38  touch develop_test.txt
+   39  git add .
+   40  git commit -m "Створено файл develop_еу"
+   41  nano develop_test.txt
+   42  git status
+   43  git add .
+   44  git commit -m "Зміненоо файл develop_test.txt"
+   45  git checkout main
+   46  git merge develop
+   47  git commit -m "Об'єднано гілки"
+   48  git log
+   49  history > command_list.csv
